@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.12.3 — Release stabilization and public-source retrieval preview
+
+- Added four versioned, public editorial source sections with explicit article locators, source edition and SHA-256 record digests.
+- Added bounded deterministic lexical search, insufficient-evidence response and no model invocation or compliance determination.
+- Mounted authenticated, workspace-scoped read-only knowledge API; no public demo data transmission or private corpus.
+- Added retrieval and API access regression tests. Full RAG, MCP, enterprise hosting and branch protection remain separate release gates.
+
 ## 1.12.2 — Green Enterprise Palette
 
 - Reverted PRISM from the graphite multi-accent palette back to a green-led enterprise identity.

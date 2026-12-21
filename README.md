@@ -2,7 +2,9 @@
 
 PRISM is an enterprise-oriented reporting, analytics and data-strategy workspace. The public application is **browser-native and deployable on GitHub Pages**: uploaded CSV/XLSX data is analysed locally in the user's browser without a Streamlit/Python server.
 
-## Current release — v1.12.2 Green Enterprise Palette
+## Current release — v1.12.3 Release stabilization and source retrieval preview
+
+- Introduces a bounded, authenticated enterprise public-source catalogue and lexical retrieval baseline with source edition, article locator and editorial-record digest. See [source knowledge preview](docs/source_knowledge.md). The public Pages demo remains local-only; MCP, full RAG and enterprise deployment are not activated.
 
 - Static GitHub Pages application served from `index.html`
 - Domain-agnostic CSV/XLSX upload with local browser processing

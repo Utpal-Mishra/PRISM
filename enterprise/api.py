@@ -45,6 +45,7 @@ from enterprise.pilot_api import router as pilot_router
 from enterprise.privacy_api import router as privacy_router
 from enterprise.quota import UsageLimitExceeded, enforce
 from enterprise.security import install_security_middleware
+from enterprise.source_knowledge_api import router as source_knowledge_router
 from enterprise.tenancy import (
     WorkspaceAccess,
     clearance_allows,
@@ -66,6 +67,7 @@ app.include_router(persistence_router)
 app.include_router(privacy_router)
 app.include_router(ai_runtime_router)
 app.include_router(pilot_router)
+app.include_router(source_knowledge_router)
 
 
 class EvidenceCreate(BaseModel):
