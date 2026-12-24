@@ -1,0 +1,3 @@
+# Offline refresh checkpoint — 2026-12-24
+
+Draft PR #45 now includes source_refresh.py and regression tests. The comparator verifies snapshot and record digests, bounds record count, restricts the source URL to the existing editorial catalogue, and reports added/removed/changed IDs for human review. Digests do not establish publisher authenticity. A changed catalogue version may change all record digests. No automatic promotion, network retrieval, scheduler, database migration, API integration or compliance determination is implemented. Production and tenant data remain excluded. Next: approved-source registry and bounded ingestion, PostgreSQL persistence, worker integration and end-to-end validation. CI must pass before merge.
